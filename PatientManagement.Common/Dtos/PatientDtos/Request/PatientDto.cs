@@ -21,6 +21,8 @@ namespace PatientManagement.Common.Dtos.PatientDtos
         [Required(ErrorMessage = "Enter your last name"), MinLength(3)]
         public string LastName { get; set; }
 
+        [Required(ErrorMessage = "Enter your Email"), MinLength(50)]
+        public string Email { get; set; }
 
         [JsonProperty("age")]
         [Required(ErrorMessage = "Enter a valid age"), Range(1, 200, ErrorMessage = "Age must be between 1 and 200")]
