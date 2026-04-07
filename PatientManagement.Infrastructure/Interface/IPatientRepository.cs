@@ -1,4 +1,5 @@
-﻿using PatientManagement.Domain.Models;
+﻿using PatientManagement.Common.Dtos.PatientDtos;
+using PatientManagement.Domain.Models;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 

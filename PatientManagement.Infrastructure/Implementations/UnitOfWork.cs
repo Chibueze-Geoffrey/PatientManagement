@@ -10,11 +10,12 @@ namespace PatientManagement.Infrastructure.Implementations
         private readonly ApplicationDbContext _context;
 
         public IPatientRepository PatientRepository { get; }
-
-        public UnitOfWork(ApplicationDbContext context, IPatientRepository patientRepository)
+        public IUserRepository UserRepository { get; }
+        public UnitOfWork(ApplicationDbContext context, IPatientRepository patientRepository, IUserRepository userRepository)
         {
             _context = context ?? throw new ArgumentNullException(nameof(context));
             PatientRepository = patientRepository ?? throw new ArgumentNullException(nameof(patientRepository));
+            UserRepository = userRepository;
         }
 
         public async Task CommitAsync()

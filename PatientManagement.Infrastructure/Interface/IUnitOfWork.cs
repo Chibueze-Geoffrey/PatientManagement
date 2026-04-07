@@ -9,8 +9,7 @@ namespace PatientManagement.Infrastructure.Interface
     public interface IUnitOfWork
     {
         IPatientRepository PatientRepository { get; }
-
-       
+        IUserRepository UserRepository { get; }
         Task CommitAsync();
     }
 }

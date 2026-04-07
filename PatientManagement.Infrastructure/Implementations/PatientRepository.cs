@@ -1,4 +1,6 @@
-﻿using Microsoft.EntityFrameworkCore;
+﻿using AutoMapper;
+using Microsoft.EntityFrameworkCore;
+using PatientManagement.Common.Dtos.PatientDtos;
 using PatientManagement.Common.Enums;
 using PatientManagement.Domain.Models;
 using PatientManagement.Infrastructure.Data;
@@ -8,10 +10,12 @@ namespace PatientManagement.Infrastructure.Implementations
 {
     public class PatientRepository : Repository<Patient>, IPatientRepository
     {
+        private readonly IMapper _mapper;
         private readonly ApplicationDbContext _context;
 
-        public PatientRepository(ApplicationDbContext context) : base(context)
+        public PatientRepository(ApplicationDbContext context, IMapper mapper) : base(context)
         {
+            _mapper = mapper;
             _context = context;
         }
 
