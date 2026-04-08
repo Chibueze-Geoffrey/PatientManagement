@@ -15,8 +15,8 @@ namespace PatientManagement.Domain.Models
         public string LastName { get; set; }
         public string Email { get; set; }
         public int Age { get; set; }
-        public int UserId {  get; set; }
-        public User User { get; set; }  
+        public int? UserId {  get; set; }
+        public User? User { get; set; }  
         public PatientStatus Status { get; set; }
 
     }

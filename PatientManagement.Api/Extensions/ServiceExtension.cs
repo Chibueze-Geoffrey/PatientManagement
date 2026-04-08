@@ -33,6 +33,7 @@ namespace PatientManagement.Api.Extensions
             services.AddScoped<IPatientService, PatientService>();
             services.AddScoped<IAuthService, AuthService>();
             services.AddScoped<IUnitOfWork, UnitOfWork>();
+            services.AddScoped<IUserRepository, UserRepository>();
             services.AddScoped<IPatientRepository, PatientRepository>();
             services.AddScoped(typeof(IRepository<>), typeof(Repository<>));
             services.AddSingleton<ILogService, LogService>();
